@@ -1,0 +1,41 @@
+# Node / Frontend Build Artifacts
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+.pnp/
+.pnp.js
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# PHP / Server Logs
+error_log
+php_error.log
+*.log
+
+# OS Artifacts
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Claude Code Local Settings
+.claude/settings.local.json

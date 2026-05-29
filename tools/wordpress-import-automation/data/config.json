@@ -1,0 +1,12 @@
+{
+  "manifests": [
+    {
+      "file": "bio-cpt-manifest.csv",
+      "limit": ""
+    },
+    {
+      "file": "news-post-manifest.csv",
+      "limit": ""
+    }
+  ]
+}

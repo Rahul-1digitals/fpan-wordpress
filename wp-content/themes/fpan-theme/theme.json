@@ -477,6 +477,11 @@
       "postTypes": [ "provider" ]
     },
     {
+      "name": "single-bio",
+      "title": "Single Staff Bio",
+      "postTypes": [ "bio" ]
+    },
+    {
       "name": "page-specialty-clinics",
       "title": "Specialty Care Clinics",
       "postTypes": [ "page" ]

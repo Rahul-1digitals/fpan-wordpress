@@ -251,3 +251,9 @@ add_action( 'init', 'fpan_register_pattern_categories', 5 );
  */
 require get_template_directory() . '/inc/block-patterns.php';
 
+/**
+ * Importable CPT presentation (companion to wp-content/plugins/fpan-content).
+ * Portable module: copy content-import/ + this require to another theme.
+ */
+require get_template_directory() . '/content-import/bootstrap.php';
+

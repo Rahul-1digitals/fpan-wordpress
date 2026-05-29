@@ -99,9 +99,20 @@ $table_prefix = 'wp_';
  *
  * @link https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/
  */
-define( 'WP_DEBUG', false );
-
 /* Add any custom values between this line and the "stop editing" line. */
+
+/**
+ * Local development environment.
+ * Required for Application Passwords on http://localhost (no HTTPS on XAMPP).
+ *
+ * @link https://developer.wordpress.org/apis/wp-config-php/#wp-environment-type
+ */
+define( 'WP_ENVIRONMENT_TYPE', 'local' );
+
+define( 'WP_DEBUG', true );
+define( 'WP_DEBUG_LOG', true );
+define( 'WP_DEBUG_DISPLAY', false );
+@ini_set( 'display_errors', '0' );
 
 
 

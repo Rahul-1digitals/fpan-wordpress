@@ -1,0 +1,46 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"site-main single-bio-page","layout":{"type":"default"}} -->
+<main class="wp-block-group site-main single-bio-page">
+
+	<!-- wp:group {"align":"full","backgroundColor":"navy","className":"clinic-page-hero bio-page-hero is-layout-constrained","style":{"spacing":{"padding":{"top":"var:preset|spacing|3xl","bottom":"var:preset|spacing|3xl"}}},"layout":{"type":"constrained"}} -->
+	<div class="wp-block-group alignfull clinic-page-hero bio-page-hero is-layout-constrained has-navy-background-color has-background" style="padding-top:var(--wp--preset--spacing--3-xl);padding-bottom:var(--wp--preset--spacing--3-xl)">
+
+		<!-- wp:group {"className":"bio-page-hero__content is-layout-constrained","layout":{"type":"constrained","contentSize":"800px"}} -->
+		<div class="wp-block-group bio-page-hero__content is-layout-constrained">
+
+			<!-- wp:paragraph {"className":"clinic-page-hero__eyebrow","textColor":"teal-light","fontSize":"sm"} -->
+			<p class="clinic-page-hero__eyebrow has-teal-light-color has-text-color has-sm-font-size">Staff Bio</p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:post-title {"level":1,"textColor":"white","fontSize":"4xl","className":"clinic-page-hero__heading"} /-->
+
+			<!-- wp:shortcode -->
+			[fpan_bio_position]
+			<!-- /wp:shortcode -->
+
+		</div>
+		<!-- /wp:group -->
+
+	</div>
+	<!-- /wp:group -->
+
+
+	<!-- wp:group {"align":"full","backgroundColor":"white","className":"bio-page-body is-layout-constrained","style":{"spacing":{"padding":{"top":"var:preset|spacing|3xl","bottom":"var:preset|spacing|3xl"}}},"layout":{"type":"constrained","contentSize":"800px"}} -->
+	<div class="wp-block-group alignfull bio-page-body is-layout-constrained has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--3-xl);padding-bottom:var(--wp--preset--spacing--3-xl)">
+
+		<!-- wp:group {"className":"bio-article","layout":{"type":"constrained","contentSize":"800px"}} -->
+		<div class="wp-block-group bio-article">
+
+			<!-- wp:post-content {"className":"bio-content","layout":{"type":"constrained"}} /-->
+
+		</div>
+		<!-- /wp:group -->
+
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
